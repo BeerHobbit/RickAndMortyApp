@@ -9,9 +9,13 @@ import SwiftUI
 
 @main
 struct RickAndMortyAppApp: App {
+    
+    @State private var coordinator = AppCoordinator()
+    
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            MainView()
+                .environment(coordinator)
         }
     }
 }
