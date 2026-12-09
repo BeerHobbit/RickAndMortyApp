@@ -14,8 +14,7 @@ enum AppTab: Hashable {
 }
 
 enum AppRoute: Hashable {
-    case characterDetails(id: Int)
+    case characterDetails(id: Int, character: Character? = nil)
     case locationDetails(id: Int)
     case episodesDetails(id: Int)
 }
-

@@ -6,6 +6,10 @@
 	objectVersion = 110;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		9D7B6D3E30C9B4A50037A976 /* Kingfisher in Frameworks */ = {isa = PBXBuildFile; productRef = 9D7B6D3D30C9B4A50037A976 /* Kingfisher */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		9D92387D30B5E68F0060B7C4 /* RickAndMortyApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = RickAndMortyApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
@@ -22,6 +26,7 @@
 		9D92387A30B5E68F0060B7C4 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			files = (
+				9D7B6D3E30C9B4A50037A976 /* Kingfisher in Frameworks */,
 			);
 		};
 /* End PBXFrameworksBuildPhase section */
@@ -60,6 +65,9 @@
 				9D92387F30B5E68F0060B7C4 /* RickAndMortyApp */,
 			);
 			name = RickAndMortyApp;
+			packageProductDependencies = (
+				9D7B6D3D30C9B4A50037A976 /* Kingfisher */,
+			);
 			productName = RickAndMortyApp;
 			productReference = 9D92387D30B5E68F0060B7C4 /* RickAndMortyApp.app */;
 			productType = "com.apple.product-type.application";
@@ -88,6 +96,9 @@
 			);
 			mainGroup = 9D92387430B5E68F0060B7C4;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				9D7B6D3C30C9B4A50037A976 /* XCRemoteSwiftPackageReference "Kingfisher" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 9D92387E30B5E68F0060B7C4 /* Products */;
 			projectDirPath = "";
@@ -264,7 +275,7 @@
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
-				SWIFT_VERSION = 5.0;
+				SWIFT_VERSION = 6.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
 			};
 			name = Debug;
@@ -297,7 +308,7 @@
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
-				SWIFT_VERSION = 5.0;
+				SWIFT_VERSION = 6.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
 			};
 			name = Release;
@@ -322,6 +333,25 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		9D7B6D3C30C9B4A50037A976 /* XCRemoteSwiftPackageReference "Kingfisher" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/onevcat/Kingfisher";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 8.17.1;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		9D7B6D3D30C9B4A50037A976 /* Kingfisher */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 9D7B6D3C30C9B4A50037A976 /* XCRemoteSwiftPackageReference "Kingfisher" */;
+			productName = Kingfisher;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 9D92387530B5E68F0060B7C4 /* Project object */;
 	validationLevel = 1;

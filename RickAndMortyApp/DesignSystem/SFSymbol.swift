@@ -9,4 +9,5 @@ enum SFSymbol {
     static let person = "person"
     static let map = "map"
     static let movie = "movieclapper"
+    static let questionmark = "questionmark"
 }

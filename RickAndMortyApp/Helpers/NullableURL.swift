@@ -8,7 +8,7 @@
 import Foundation
 
 @propertyWrapper
-struct NullableURL: Decodable {
+struct NullableURL: Hashable, Decodable {
     let wrappedValue: URL?
     
     init(wrappedValue: URL?) {

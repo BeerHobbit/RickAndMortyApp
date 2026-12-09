@@ -7,7 +7,7 @@
 
 import Foundation
 
-struct Character: Identifiable, Sendable, Decodable {
+struct Character: Identifiable, Hashable, Sendable, Decodable {
     let id: Int
     let name: String
     let status: Status
@@ -41,7 +41,7 @@ enum Gender: String, Decodable, CaseIterable {
     case unknown
 }
 
-struct CharacterLocation: Decodable {
+struct CharacterLocation: Hashable, Decodable {
     let name: String
     @NullableURL var url: URL?
 }
