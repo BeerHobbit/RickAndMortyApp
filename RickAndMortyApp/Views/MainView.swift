@@ -57,8 +57,8 @@ struct MainView: View {
     @ViewBuilder
     private func destination(for route: AppRoute) -> some View {
         switch route {
-        case .characterDetails(id: let id, _):
-            Text(String(id))
+        case .characterDetails(id: let id, let character):
+            CharacterDetailsView(id: id, character: character)
         case .episodesDetails(let id):
             Text(String(id))
         case .locationDetails(let id):

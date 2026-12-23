@@ -42,7 +42,7 @@ struct CharactersView: View {
                     ForEach(characters) { character in
                         CharacterCell(character: character)
                             .onTapGesture {
-                                coordinator.push(.characterDetails(id: character.id))
+                                coordinator.push(.characterDetails(id: character.id, character: character))
                             }
                     }
                 }
